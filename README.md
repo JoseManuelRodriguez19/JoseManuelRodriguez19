@@ -1,44 +1,48 @@
 # José Manuel Rodríguez
-**IT Support & Systems Specialist · Software Engineer in Training**
 
-[LinkedIn](https://www.linkedin.com/in/rodriguez-reyes-jose-manuel) · [Email](mailto:rodriguez.reyes.josemanuel15@gmail.com) · [GitHub](https://github.com/JoseManuelRodriguez19)
+**Full-Stack Developer · Computer Systems Engineering Student**
 
----
-# Hi there, I'm José Manuel 👋
+I build secure web platforms with TypeScript, Next.js and Supabase, and I'm strengthening my computer science fundamentals: algorithms, data structures and computer architecture.
 
-**Computer Systems Engineering Student (Summer 2028) | Software Engineer Intern Candidate**
-
-I combine a strong foundation in low-level hardware architecture with modern full-stack web development. Currently, I work as a freelance software engineer building scalable, strictly type-safe platforms.
-
-### 👨‍💻 About Me
-- 🎓 Studying B.S. in Computer Systems Engineering.
-- 💻 Building secure, high-performance web portals with **TypeScript, Next.js, and Supabase** (consistently achieving 98-100 Lighthouse scores).
-- ⚙️ Deeply interested in algorithmic efficiency, Object-Oriented Programming (OOP), and CI/CD pipelines.
-- 
-
-### 🛠 Tech Stack
-*   **Languages:** Java, Python, TypeScript, JavaScript, SQL, C++, C#, x86 Assembly
-*   **Frontend & Backend:** Next.js, Node.js, RESTful APIs, MVC Architecture
-*   **Database & Cloud:** Supabase, Vercel, MySQL, Microsoft Azure
-*   **Core Concepts:** Data Structures & Algorithms, Cryptography, CI/CD, SDLC
+[LinkedIn](https://www.linkedin.com/in/rodriguez-reyes-jose-manuel) · [Email](mailto:rodriguez.reyes.josemanuel15@gmail.com)
 
 ---
 
-## Active Readings
+### Featured work
 
-* 📖 **The Elements of Computing Systems** — *Noam Nisan & Shimon Schocken*
-* 📖 **Algorithms, 4th Edition** — *Robert Sedgewick & Kevin Wayne*
+**SIAM: Secretaría de Acción para la Mujer (STUNAM)** · Freelance, 2026
+
+Institutional platform with a public website and four role-based dashboards that replaced spreadsheet workflows for worker records, event registration and document review.
+
+- Sole developer, from requirements to deployment and user training
+- PostgreSQL data model with Row Level Security protecting personal data and minors' records
+- Automated SQL and Vitest test suites; separate production and staging environments on Vercel
+
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Vercel`
+
+[Visit site](https://secretariadeaccionparalamujerstunam.com.mx/) · Private repository
 
 ---
 
-## Core Repositories
-* **[PoliAsesor](https://github.com/JoseManuelRodriguez19/PoliAsesor.git)** — Full-stack educational networking platform to connect students for academic tutoring, applying MVC architecture.
-* **[NeetCode-150-TS](https://github.com/JoseManuelRodriguez19/algorithmic-problems-ts.git)** — Data Structures, Big-O Analysis & Problem Solving in TypeScript. *(In Progress)*
-* **[Nand2Tetris-Architecture](https://github.com/JoseManuelRodriguez19/Nand2Tetris.git)** — Logic Gates, ALU, CPU, Memory & OS Architecture. *(Active)*
-* **[Algorithms-Princeton](https://github.com/JoseManuelRodriguez19/Algorithms1_PrincetonU.git)** — Classical Algorithms & Data Structures implementations in Java. *(Active)*
+### Currently learning
 
-  
+- **Algorithms, Part I**: Princeton University (Coursera)
+- **[Nand2Tetris](https://github.com/JoseManuelRodriguez19/Nand2Tetris)**: building a computer from logic gates up
+- **Data structures and algorithms practice**: [problem solutions](https://github.com/JoseManuelRodriguez19/algorithmic-problems-ts) in TypeScript, JavaScript and Python
 
 ---
 
+### Tech
 
+- **Languages:** TypeScript, JavaScript, Java, Python, SQL
+- **Web:** Next.js, React
+- **Data and cloud:** Supabase, PostgreSQL, SQL Server, Vercel
+- **Tools:** Git, GitHub, Vitest
+
+---
+
+### Education
+
+- **B.S. Computer Systems Engineering**: UNITEC · Expected 2028
+- **Computer Systems Engineering coursework**: ESCOM, Instituto Politécnico Nacional · 2023–2025
+- **Technician in Programming**: Instituto Politécnico Nacional (CECyT 9) · 2022
