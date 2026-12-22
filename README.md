@@ -16,7 +16,7 @@ Institutional platform with a public website and four role-based dashboards that
 
 - Sole developer, from requirements to deployment and user training
 - PostgreSQL data model with Row Level Security protecting personal data and minors' records
-- Automated SQL and Vitest test suites; separate production and staging environments on Vercel
+- Automated SQL and Vitest test suites; deployed on Vercel
 
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `Vercel`
 
